@@ -31,7 +31,7 @@ export default function LoginScreen() {
             setLoading(true);
             const user = await login(data);
             console.log(user);
-            router.replace('/home');
+            router.replace('/logout');
         } catch (error: any) {
             const message = error.message || 'حدث خطأ ما';
             setErrorMessage(message);

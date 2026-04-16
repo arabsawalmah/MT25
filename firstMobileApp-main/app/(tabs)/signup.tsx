@@ -43,7 +43,7 @@ export default function SignupScreen() {
                 password: data.password,
             });
             console.log(user);
-            router.replace('/home');
+            router.replace('/logout');
         } catch (error: any) {
             const message = error.message || 'حدث خطأ ما';
             setErrorMessage(message);

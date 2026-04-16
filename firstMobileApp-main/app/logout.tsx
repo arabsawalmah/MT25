@@ -3,7 +3,7 @@ import { View, Text, StyleSheet, Pressable, SafeAreaView } from 'react-native';
 import { router } from 'expo-router';
 import StorageService from '@/services/StorageService';
 
-export default function HomeScreen() {
+export default function LogOutScreen() {
   const [userEmail, setUserEmail] = React.useState<string>('');
 
   React.useEffect(() => {
